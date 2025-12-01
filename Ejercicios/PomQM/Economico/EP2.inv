@@ -1,0 +1,18 @@
+9.2,1,2,1000,(untitled)
+"POM for Windows 5.2 Build 0.121 Taylor edition 12"
+1,1,0,0,0,0,0
+0,1,0,0,1,0,0
+2,False,0,0,0,0,0,0
+7,1
+1
+Model, 0, 0,
+Demand rate(D), 0, 5000,
+Setup/ordering cost(S), 0, 500,
+Holding/carrying cost(H), 0, 15,
+Daily production rate(p), 0, 55,
+Enter Days per year or, 0, 365,
+Enter Daily demand rate(d), 0, 0,
+Unit cost, 0, 0,
+-1, -1
+done
+""
